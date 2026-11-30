@@ -3,9 +3,8 @@ numpy
 scikit-learn
 matplotlib
 seaborn
-pyyaml
+PyYAML
 streamlit
 reportlab
-PyYAML
 Pillow
 tabulate
